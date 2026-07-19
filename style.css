@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+.upperAll{
+    display: flex;
+    width: 489px;
+    height: 557px;
+    border-radius: 35px;
+    border: 5px solid black;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.lowerAll{
+    display: flex;
+    width: 489px;
+    height: 112px;
+    border-radius: 35px;
+    border: 5px solid black;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+}
+AllInOne{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+img{
+    height: 200px;
+    margin-top: 30px;
+}
+.CityTitle{
+    font-size: 60px;
+    font-weight: 900;
+}
+.tempdeg{
+    font-size: 80px;
+    font-weight: 540;
+}
+.shortdesc{
+    font-size: 40px;
+    font-weight: 500;
+    text-align: center;
+}
+.searchinput{
+    width: 362px;
+    height: 90px;
+    border: black solid 1px;
+    margin-left: 11px;
+    margin-right: 11px;
+    border-radius: 24px;
+    font-size: 60px;
+    font-weight: 600;
+    margin-left: 1px;
+    transition: 0.3s;
+}
+.searchBTN{
+    width: 90px;
+    height: 90px;
+    border: black solid 3px;
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+.SearchICON{
+    width: 46px;
+    height: 46px;
+    margin-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+}
+.searchBTN:hover{
+    background-color: #939393;
+}
+.searchBTN:active{
+    background-color: #fd8d8d;
+    transition: 0.01s;
+}
+.searchinput:hover{
+    border-color: #84c1bc;
+}
+.searchinput:focus{
+    border: #30ffef 3px solid;
+}
