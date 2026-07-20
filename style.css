@@ -95,3 +95,50 @@ img{
 .searchinput:focus{
     border: #30ffef 3px solid;
 }
+@media (max-width: 900px) {
+    .CityTitle{
+        font-size: 45px;
+        font-weight: 799;
+    }
+    .upperAll {
+        display: flex;
+        width: 361px;
+        height: 429px;
+        border-radius: 35px;
+        border: 5px solid black;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .lowerAll{
+        display: flex;
+        width: 361px;
+        height: 112px;
+        border-radius: 35px;
+        border: 5px solid black;
+        margin-top: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+    img{
+        height: 146px;
+        margin-top: 30px;
+    }
+    .tempdeg{
+        font-size: 80px;
+        font-weight: 540;
+    }
+    .searchinput{
+        width: 240px;
+        height: 94px;
+        border: black solid 1px;
+        text-align: center;
+        margin-left: 11px;
+        margin-right: 11px;
+        border-radius: 24px;
+        font-size: 45px;
+        font-weight: 600;
+        margin-left: 1px;
+        transition: 0.3s;
+    }
+}
